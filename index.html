@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dice Roller Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎲 Dice Roller Game</h1>
+    <p>Click the button and test your luck!</p>
+
+    <div class="dice-box">
+      <div id="dice" class="dice">🎲</div>
+    </div>
+
+    <h2 id="result">Roll the dice!</h2>
+
+    <button onclick="rollDice()">Roll Dice</button>
+
+    <div class="score-card">
+      <p>Total Rolls: <span id="rollCount">0</span></p>
+      <p>Last Number: <span id="lastNumber">-</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
